@@ -425,6 +425,9 @@ body { overflow: hidden; }
   .oreda { width: 48px; }
   .hud-vanster, .hud-hoger { gap: 5px; }
   .marke { padding: 5px 8px 5px 6px; }
+  /* the whole recipe stays in sight: it wraps instead of hiding its end (»= sparkcykel«) */
+  #recept { flex-wrap: wrap; row-gap: 4px; gap: 5px; overflow: visible; font-size: 13px; }
+  .recept-sak { padding: 4px 9px 4px 6px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
